@@ -1,0 +1,22 @@
+
+@import "tailwindcss";
+@layer utilities {
+
+  @keyframes move-gradient {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .animated-gradient {
+    background-size: 400% 400%;
+    
+    animation: move-gradient 45s ease infinite; 
+  }
+}
